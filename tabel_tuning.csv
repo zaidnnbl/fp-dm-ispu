@@ -1,0 +1,4 @@
+Model,CV F1 macro (mean),CV F1 macro (std),Parameter terbaik
+Decision Tree,0.9787,0.0123,"{'model__class_weight': 'balanced', 'model__max_depth': 8, 'model__min_samples_leaf': 1}"
+Random Forest,0.9788,0.0123,"{'model__class_weight': 'balanced', 'model__max_depth': None, 'model__min_samples_leaf': 1, 'model__n_estimators': 300}"
+k-NN,0.8722,0.0235,"{'model__n_neighbors': 9, 'model__weights': 'distance'}"
